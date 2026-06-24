@@ -1,0 +1,25 @@
+# Local Configuration (contains database credentials and VAPID keys)
+includes/config.php
+
+# Composer dependencies
+vendor/
+composer.phar
+
+# Development environment / IDE configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and databases
+*.log
+database_backup.sql
